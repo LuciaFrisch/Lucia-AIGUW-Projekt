@@ -127,3 +127,4 @@ Aufbau: Z-Image Turbo (`z_image_turbo_bf16`) → LoRA mit «CargadorLoRAModeloSo
 ## Rechte
 
 - Bildrechte am Dataset: Carboncillo: eigene Zeichnungen. lcnoir: Material Dritter (Fotos von Pinterest) – deshalb zeige ich nur einen kleinen Auszug des Datasets und lade die Originalbilder nicht hoch. Sombrateatro: [eigene Bilder / Material Dritter]
+- 
