@@ -76,7 +76,7 @@ lcnoir, top-down view of a spiral staircase, a woman in a red dress lying on the
 
 ### Training 2 – Carboncillo (Kohlezeichnung)
 - **Setup:** 4 Fotos meiner Kohleporträts, Trigger `Carboncillo`, 1000 Steps, Rank 16.
-- **Beobachtung:** Weil ich nur wenige eigene Zeichnungen hatte, waren die Ergebnisse schwach. 4 Zeichnungen waren zu wenig. Die Gesichter in den Samples sahen zwar gezeichnet aus, aber eher allgemein und nicht wie mein Strich. Die Katze blieb ein Foto, und das Trigger-Wort allein ergab einen Stein – das Modell verstand «Carboncillo» als «Kohle». Zum Vergleich ein Bild mit «charcoal drawing» ohne LoRA: [`outputs/versuch-ohne-lora-kohle.png`](outputs/versuch-ohne-lora-kohle.png).
+- **Beobachtung:** Weil ich nur wenige eigene Zeichnungen hatte, waren die Ergebnisse schwach. 4 Zeichnungen waren zu wenig. Die Gesichter in den Samples sahen zwar gezeichnet aus, aber eher allgemein und nicht wie mein Strich. Die Katze blieb ein Foto, und das Trigger-Wort allein ergab einen Stein – das Modell verstand «Carboncillo» als «Kohle».
 - **Änderung für den nächsten Versuch:** Ich habe mich auf den Stil der dramatischen Fotografien konzentriert, mit einem neuen, erfundenen Trigger-Wort (`lcnoir`), das das Modell nicht schon kennt. Das Trigger-Wort habe ich mit Hilfe von Claude (KI-Assistent) gefunden.
 
 ### Training 3 – lcnoir (finales LoRA)
@@ -86,21 +86,14 @@ lcnoir, top-down view of a spiral staircase, a woman in a red dress lying on the
 
 ![Versuch mit Steg und Hand](outputs/versuch-steg-hand.png)
 
-- **Fehler, den ich bemerkt habe:** Beim Bild der rennenden Elena (Titelbild) war der LoRA-Node zwar im Workflow, aber nicht mit dem KSampler verbunden. Das Bild zeigt also nur das Basismodell. Auch ein erster Test derselben Szene ([`outputs/versuch-rennen-ohne-lora.png`](outputs/versuch-rennen-ohne-lora.png)) ist ohne LoRA entstanden.
-
 ### Vergleich mit einem fremden LoRA
 Die Spiegel-Szene habe ich zuerst mit dem LoRA eines Mitstudenten erzeugt (Stärke 0.8). Danach habe ich sie mit demselben Prompt und Seed mit meinem LoRA `lcnoir` neu generiert. Mit meinem LoRA wird das Bild deutlich dunkler und filmischer: tiefe Schatten, eine einzelne Lampe, Filmkorn, warme Rot-Orange-Töne – genau der Look aus meinem Dataset.
 
 | Mit fremdem LoRA | Mit meinem LoRA (lcnoir) |
 |---|---|
-| ![Spiegel mit fremdem LoRA](outputs/vergleich-spiegel-fremdes-lora.png) | ![Spiegel mit meinem LoRA](outputs/resultat-1.png) |
+| ![Spiegel mit fremdem LoRA](outputs/vergleich-spiegel-fremdes-lora.png) | ![Spiegel mit meinem LoRA](outputs/resultat-2.png) |
 
-`resultat-2` (Elena schwebend) ist ebenfalls mit dem fremden LoRA entstanden.
-
-### Vorlage: Illustrationen aus dem Mentorat
-Als Ausgangspunkt für die Szenen dienten meine Illustrationen aus dem Mentorat:
-
-![Vorlage aus dem Mentorat](outputs/vorlage-illustration-storytelling.png)
+`resultat-1` (Elena schwebend) ist ebenfalls mit dem fremden LoRA entstanden.
 
 ---
 
@@ -108,8 +101,8 @@ Als Ausgangspunkt für die Szenen dienten meine Illustrationen aus dem Mentorat:
 
 **Ausgewählte Outputs:**
 
-![Resultat 1: Elena vor dem zerbrochenen Spiegel (mit meinem LoRA)](outputs/resultat-1.png)
-![Resultat 2: Elena schwebt, umwickelt von rotem Faden (mit dem fremden LoRA)](outputs/resultat-2.png)
+![Resultat 1: Elena schwebt, umwickelt von rotem Faden (mit dem fremden LoRA)](outputs/resultat-1png.png)
+![Resultat 2: Elena vor dem zerbrochenen Spiegel (mit meinem LoRA)](outputs/resultat-2.png)
 
 **ComfyUI-Workflow:** [`workflows/workflow.json`](workflows/workflow.json) (Spiegel-Bild, mit meinem LoRA) · [`workflows/workflow-steg.json`](workflows/workflow-steg.json) (Steg-Bild, mit meinem LoRA, Checkpoint 2750)
 
